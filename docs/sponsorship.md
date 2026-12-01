@@ -1,8 +1,8 @@
 ---
-description: "Become a sponsor of utPLSQL: recognition tiers for organizations, commercial support, consulting, and individual sponsorship. utPLSQL stays free and open source."
+description: "Get support for utPLSQL or become a sponsor: commercial support, consulting, recognition tiers for organizations and individual sponsorship. utPLSQL stays free and open source."
 ---
 
-# Sponsorship
+# Support and sponsorship
 
 Sponsorship secures financing needed to keep utPLSQL projects under active development in a sustainable, predictable fashion.
 In particular, it covers the following activities:
