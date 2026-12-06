@@ -1465,6 +1465,73 @@
     <div class="md-post__meta md-meta">
       <ul class="md-meta__list">
         <li class="md-meta__item">
+          <time datetime="2019-07-12 09:00:00+00:00">July 12, 2019</time></li>
+        
+          <li class="md-meta__item">
+            in
+            
+              <a href="../../releases.html" class="md-meta__link">releases</a>, 
+              <a href="../../utplsql-java-api.html" class="md-meta__link">utplsql-java-api</a></li>
+        
+        
+          
+          <li class="md-meta__item">
+            
+              1 min read
+            
+          </li>
+        
+        
+      </ul>
+      
+    </div>
+  </header>
+  <div class="md-post__content md-typeset">
+    <h2 id="changes-in-release-317"><a class="toclink" href="../../../utplsql-java-api-v317-released.html">Changes in release 3.1.7</a></h2>
+<h3 id="highlights"><a class="toclink" href="../../../utplsql-java-api-v317-released.html#highlights">Highlights</a></h3>
+<ul>
+<li>utPLSQL java-api now supports JDK 8-12</li>
+<li>Support to call <a href="https://github.com/utPLSQL/utPLSQL/blob/v3.1.7/docs/userguide/annotations.md#tags">Tags</a></li>
+<li>Support for <a href="https://github.com/utPLSQL/utPLSQL/blob/v3.1.7/docs/userguide/running-unit-tests.md#random-order">random order</a> of test execution</li>
+</ul>
+<h3 id="changes-in-public-api"><a class="toclink" href="../../../utplsql-java-api-v317-released.html#changes-in-public-api">Changes in public API</a></h3>
+<ul>
+<li><code>CompatibilityProxy</code></li>
+<li>It's possible to instantiate it with an optional <code>assumedUtPlsql</code> version. This replaces the former <code>skipCompatibilityCheck</code> parameter</li>
+<li>Method <code>getDatabaseVersion</code> is now deprecated in favor of <code>getUtPlsqlVersion</code> and <code>getRealDbPlsqlVersion</code></li>
+<li><code>TestRunner</code></li>
+<li><code>getOptions</code> returns the current <code>TestRunnerOptions</code> now</li>
+</ul>
+<h3 id="internal-changes"><a class="toclink" href="../../../utplsql-java-api-v317-released.html#internal-changes">Internal changes</a></h3>
+<ul>
+<li>Added several new tests</li>
+<li>Several small refactorings</li>
+<li>Additional logging</li>
+<li>Preparations to completely rewrite the api</li>
+</ul>
+<h2 id="download"><a class="toclink" href="../../../utplsql-java-api-v317-released.html#download">Download</a></h2>
+<p>https://packagecloud.io/utPLSQL/utPLSQL-java-api/packages/java/org.utplsql/java-api-3.1.7.jar</p>
+<h3 id="maven"><a class="toclink" href="../../../utplsql-java-api-v317-released.html#maven">Maven</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>&lt;dependency&gt;
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>  &lt;groupId&gt;org.utplsql&lt;/groupId&gt;
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>  &lt;artifactId&gt;java-api&lt;/artifactId&gt;
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>  &lt;version&gt;3.1.7&lt;/version&gt;
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>&lt;/dependency&gt;
+</span></code></pre></div>
+<h3 id="gradle"><a class="toclink" href="../../../utplsql-java-api-v317-released.html#gradle">Gradle</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>compile 'org.utplsql:java-api:3.1.7'
+</span></code></pre></div>
+    
+    
+  </div>
+</article>
+      
+        <article class="md-post md-post--excerpt">
+  <header class="md-post__header">
+    
+    <div class="md-post__meta md-meta">
+      <ul class="md-meta__list">
+        <li class="md-meta__item">
           <time datetime="2019-06-18 00:00:00+00:00">June 18, 2019</time></li>
         
           <li class="md-meta__item">
@@ -2048,63 +2115,6 @@
 <li>Fixed issue with wrong exception getting thrown when suite failed and there was a pending distributed transaction (<a href="https://github.com/utPLSQL/utPLSQL/issues/601">#601</a>)</li>
 <li>Fixed file-mapper issue where two files were mapped into the same object and caused <code>ORA-00001: unique constraint (UTP3.UT_COVERAGE_SOURCES_TMP_PK) violated</code> (<a href="https://github.com/utPLSQL/utPLSQL/issues/568">#568</a>)</li>
 </ul>
-    
-    
-  </div>
-</article>
-      
-        <article class="md-post md-post--excerpt">
-  <header class="md-post__header">
-    
-    <div class="md-post__meta md-meta">
-      <ul class="md-meta__list">
-        <li class="md-meta__item">
-          <time datetime="2018-03-29 00:00:00+00:00">March 29, 2018</time></li>
-        
-          <li class="md-meta__item">
-            in
-            
-              <a href="../../releases.html" class="md-meta__link">releases</a>, 
-              <a href="../../utplsql-core.html" class="md-meta__link">utplsql-core</a></li>
-        
-        
-          
-          <li class="md-meta__item">
-            
-              1 min read
-            
-          </li>
-        
-        
-      </ul>
-      
-    </div>
-  </header>
-  <div class="md-post__content md-typeset">
-    <h2 id="utplsql-cli-v310-released"><a class="toclink" href="../../../utplsql-cli-v310-released.html">utPLSQL-cli v3.1.0 released</a></h2>
-<h3 id="utplsql-cli-v310-released_1"><a class="toclink" href="../../../utplsql-cli-v310-released.html#utplsql-cli-v310-released_1">utPLSQL-cli v3.1.0 released</a></h3>
-<p><a href="https://github.com/utPLSQL/utPLSQL-cli/releases/tag/v3.1.0">Release download page</a>
-<a href="https://github.com/utPLSQL/utPLSQL-cli/blob/v3.1.0/README.md">Readme</a></p>
-<h4 id="requirements"><a class="toclink" href="../../../utplsql-cli-v310-released.html#requirements">Requirements</a></h4>
-<ul>
-<li><a href="http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html">Java8</a></li>
-<li>Oracle JDBC driver file (ojdbc8.jar) is required    </li>
-<li>Oracle i18n driver file (orai18n.jar) is required for national character-set support</li>
-</ul>
-<p>Both driver files need to be <a href="http://www.oracle.com/technetwork/database/features/jdbc/jdbc-ucp-122-3110062.html">downloaded</a> and placed in <code>utPLSQL-cli/lib</code> folder</p>
-<h4 id="compatibility"><a class="toclink" href="../../../utplsql-cli-v310-released.html#compatibility">Compatibility</a></h4>
-<p>This version of java-api is compatible with all versions of utPLSQL from 3.0.0 to 3.1.0. 
-We encourage you to always use the latest version of cli to communicate with a v3 core.</p>
-<h4 id="changes-in-this-release"><a class="toclink" href="../../../utplsql-cli-v310-released.html#changes-in-this-release">Changes in this release</a></h4>
-<p><em>Enhancements</em>
-- Support for custom reporters. Just call utplsql run user/pass@connstr -f=my_custom_reporter and cli will try to use a database-reporter with the given name
-- Assets necessary for CoverageHTMLReporter are written to $outputFileName-assets folder (<a href="https://github.com/utPLSQL/utPLSQL-java-api/issues/39">utPLSQL/utPLSQL-java-api#39</a>)
-- Realtime-Feedback: Output to screen is immediate, output to files is in bulks (<a href="https://github.com/utPLSQL/utPLSQL-cli/issues/68">#68</a>)
-- NLS-Support from environment (<a href="https://github.com/utPLSQL/utPLSQL-cli/issues/56">#56</a>)</p>
-<p><em>Bugfixes</em>
-- The correct usage is now stated in help message (<a href="https://github.com/utPLSQL/utPLSQL-cli/issues/63">#63</a>)
-- Several small improvements</p>
-<p>For more info on improvements and fixes, check out the <a href="https://cleandatabase.wordpress.com/2018/03/29/open-source-engagement-for-utplsql/">blog post from Samuel Nitsche</a></p>
     
     
   </div>
